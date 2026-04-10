@@ -1,0 +1,1034 @@
+<!DOCTYPE html>
+<html lang="bn" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Muslim Youth Community — গঠনতন্ত্র</title>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Noto+Serif+Bengali:wght@300;400;500;600;700&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #1a1208;
+    --parchment: #f7f0e3;
+    --gold: #b8860b;
+    --gold-light: #d4a843;
+    --gold-pale: #f5e6b8;
+    --emerald: #1a4a35;
+    --emerald-mid: #2d6b4e;
+    --emerald-light: #e8f4ee;
+    --cream: #fdf8ef;
+    --border: #c9a84c;
+    --text-body: #2c1f0e;
+    --text-muted: #6b5533;
+    --shadow: rgba(26, 18, 8, 0.15);
+  }
+
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--parchment);
+    background-image: 
+      radial-gradient(ellipse at 20% 0%, rgba(184,134,11,0.08) 0%, transparent 50%),
+      radial-gradient(ellipse at 80% 100%, rgba(26,74,53,0.08) 0%, transparent 50%);
+    font-family: 'Noto Serif Bengali', serif;
+    color: var(--text-body);
+    min-height: 100vh;
+  }
+
+  /* ── COVER PAGE ── */
+  .cover {
+    min-height: 100vh;
+    background: linear-gradient(160deg, var(--emerald) 0%, #0f2d1e 60%, #1a1208 100%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem 1.5rem;
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+  }
+
+  .cover::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: 
+      radial-gradient(circle at 50% 30%, rgba(212,168,67,0.15) 0%, transparent 60%),
+      repeating-linear-gradient(45deg, transparent, transparent 40px, rgba(255,255,255,0.01) 40px, rgba(255,255,255,0.01) 41px);
+  }
+
+  .cover-frame {
+    border: 1px solid rgba(212,168,67,0.4);
+    border-radius: 2px;
+    padding: 3rem 2rem;
+    max-width: 640px;
+    width: 100%;
+    position: relative;
+  }
+
+  .cover-frame::before,
+  .cover-frame::after {
+    content: '';
+    position: absolute;
+    width: 28px;
+    height: 28px;
+    border-color: var(--gold-light);
+    border-style: solid;
+  }
+  .cover-frame::before {
+    top: -1px; left: -1px;
+    border-width: 2px 0 0 2px;
+  }
+  .cover-frame::after {
+    bottom: -1px; right: -1px;
+    border-width: 0 2px 2px 0;
+  }
+
+  .cover-corner-br {
+    position: absolute;
+    top: -1px; right: -1px;
+    width: 28px; height: 28px;
+    border-top: 2px solid var(--gold-light);
+    border-right: 2px solid var(--gold-light);
+  }
+  .cover-corner-bl {
+    position: absolute;
+    bottom: -1px; left: -1px;
+    width: 28px; height: 28px;
+    border-bottom: 2px solid var(--gold-light);
+    border-left: 2px solid var(--gold-light);
+  }
+
+  .bismillah {
+    font-family: 'Amiri', serif;
+    font-size: clamp(1.6rem, 5vw, 2.4rem);
+    color: var(--gold-light);
+    letter-spacing: 0.05em;
+    margin-bottom: 0.4rem;
+    line-height: 1.4;
+  }
+
+  .bismillah-translation {
+    font-size: 0.8rem;
+    color: rgba(245,230,184,0.7);
+    font-style: italic;
+    margin-bottom: 2rem;
+  }
+
+  .cover-divider {
+    width: 60px;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--gold-light), transparent);
+    margin: 1.4rem auto;
+  }
+
+  .org-name-bn {
+    font-family: 'Noto Serif Bengali', serif;
+    font-size: clamp(1.4rem, 5vw, 2rem);
+    font-weight: 700;
+    color: #fff;
+    line-height: 1.3;
+    margin-bottom: 0.3rem;
+  }
+
+  .org-name-en {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1rem, 4vw, 1.5rem);
+    font-weight: 700;
+    color: var(--gold-light);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 0.3rem;
+  }
+
+  .org-abbr {
+    font-family: 'Playfair Display', serif;
+    font-size: 0.9rem;
+    color: rgba(245,230,184,0.6);
+    letter-spacing: 0.3em;
+    margin-bottom: 2rem;
+  }
+
+  .cover-subtitle {
+    font-size: 0.85rem;
+    color: rgba(245,230,184,0.8);
+    letter-spacing: 0.05em;
+    margin-bottom: 1.5rem;
+  }
+
+  .cover-ayah {
+    background: rgba(255,255,255,0.05);
+    border-left: 2px solid var(--gold-light);
+    padding: 1rem 1.2rem;
+    border-radius: 0 4px 4px 0;
+    text-align: left;
+  }
+
+  .cover-ayah p {
+    font-size: 0.82rem;
+    color: rgba(245,230,184,0.9);
+    line-height: 1.8;
+    font-style: italic;
+  }
+
+  .cover-tagline {
+    position: absolute;
+    bottom: 1.2rem;
+    font-size: 0.7rem;
+    color: rgba(245,230,184,0.4);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+
+  /* ── MAIN CONTENT ── */
+  .content-wrapper {
+    max-width: 780px;
+    margin: 0 auto;
+    padding: 3rem 1.25rem 5rem;
+  }
+
+  /* ── SECTION: PREAMBLE ── */
+  .preamble-section {
+    background: var(--emerald);
+    border-radius: 4px;
+    padding: 2.5rem 2rem;
+    margin-bottom: 2.5rem;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 4px 24px var(--shadow);
+  }
+
+  .preamble-section::after {
+    content: '"';
+    font-family: 'Playfair Display', serif;
+    font-size: 12rem;
+    color: rgba(255,255,255,0.04);
+    position: absolute;
+    top: -2rem;
+    right: 1rem;
+    line-height: 1;
+    pointer-events: none;
+  }
+
+  .section-label {
+    font-family: 'Playfair Display', serif;
+    font-size: 0.65rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--gold-light);
+    margin-bottom: 0.8rem;
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+  }
+
+  .section-label::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: linear-gradient(90deg, var(--gold-light), transparent);
+    opacity: 0.4;
+  }
+
+  .preamble-section .section-label {
+    color: var(--gold-light);
+  }
+
+  .preamble-text {
+    font-size: 0.95rem;
+    color: rgba(255,255,255,0.9);
+    line-height: 2;
+    text-align: justify;
+  }
+
+  /* ── CHAPTER HEADER ── */
+  .chapter {
+    margin-bottom: 2.5rem;
+    animation: fadeUp 0.5s ease both;
+  }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(16px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  .chapter-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .chapter-number {
+    background: var(--emerald);
+    color: var(--gold-light);
+    font-family: 'Amiri', serif;
+    font-size: 1.1rem;
+    font-weight: 700;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    box-shadow: 0 2px 8px rgba(26,74,53,0.3);
+  }
+
+  .chapter-title {
+    font-family: 'Noto Serif Bengali', serif;
+    font-size: clamp(1rem, 3.5vw, 1.25rem);
+    font-weight: 700;
+    color: var(--emerald);
+    line-height: 1.4;
+    padding-top: 0.2rem;
+  }
+
+  /* ── ARTICLE ── */
+  .article {
+    margin-bottom: 1.8rem;
+    padding: 1.4rem 1.5rem;
+    background: var(--cream);
+    border-radius: 4px;
+    border-left: 3px solid var(--border);
+    box-shadow: 0 1px 6px var(--shadow);
+  }
+
+  .article-title {
+    font-family: 'Noto Serif Bengali', serif;
+    font-size: 0.92rem;
+    font-weight: 700;
+    color: var(--emerald);
+    margin-bottom: 0.75rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px dashed rgba(201,168,76,0.4);
+  }
+
+  .article-body {
+    font-size: 0.88rem;
+    line-height: 2;
+    color: var(--text-body);
+    text-align: justify;
+  }
+
+  /* ── BULLET LISTS ── */
+  .value-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    margin-top: 0.5rem;
+  }
+
+  .value-list li {
+    display: flex;
+    gap: 0.7rem;
+    align-items: flex-start;
+    font-size: 0.88rem;
+    line-height: 1.9;
+  }
+
+  .value-list li::before {
+    content: '✦';
+    color: var(--gold);
+    flex-shrink: 0;
+    margin-top: 0.1rem;
+    font-size: 0.7rem;
+  }
+
+  /* ── HIERARCHY VISUAL ── */
+  .org-hierarchy {
+    background: var(--emerald-light);
+    border: 1px solid rgba(26,74,53,0.2);
+    border-radius: 4px;
+    padding: 1.2rem;
+    margin: 0.8rem 0;
+    text-align: center;
+  }
+
+  .hierarchy-flow {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.3rem;
+  }
+
+  .hierarchy-node {
+    background: var(--emerald);
+    color: #fff;
+    padding: 0.4rem 1.2rem;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+
+  .hierarchy-arrow {
+    color: var(--gold);
+    font-size: 1rem;
+  }
+
+  .hierarchy-note {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    margin-top: 0.6rem;
+    font-style: italic;
+  }
+
+  /* ── PLEDGE SECTION ── */
+  .pledge-section {
+    background: linear-gradient(135deg, var(--emerald) 0%, #0f2d1e 100%);
+    border-radius: 6px;
+    padding: 2.5rem 2rem;
+    margin: 2.5rem 0;
+    text-align: center;
+    box-shadow: 0 6px 30px var(--shadow);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .pledge-section::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at 50% 0%, rgba(212,168,67,0.15), transparent 65%);
+  }
+
+  .pledge-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.1rem;
+    color: var(--gold-light);
+    letter-spacing: 0.08em;
+    margin-bottom: 1.5rem;
+    position: relative;
+  }
+
+  .pledge-text {
+    font-size: 0.9rem;
+    color: rgba(255,255,255,0.9);
+    line-height: 2.1;
+    text-align: justify;
+    position: relative;
+    margin-bottom: 2rem;
+  }
+
+  .pledge-sig {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 1rem;
+    flex-wrap: wrap;
+    position: relative;
+    border-top: 1px solid rgba(212,168,67,0.3);
+    padding-top: 1.2rem;
+  }
+
+  .sig-field {
+    flex: 1;
+    min-width: 140px;
+    text-align: left;
+  }
+
+  .sig-line {
+    border-bottom: 1px solid rgba(212,168,67,0.5);
+    margin-bottom: 0.3rem;
+    height: 28px;
+  }
+
+  .sig-label {
+    font-size: 0.72rem;
+    color: rgba(245,230,184,0.6);
+    letter-spacing: 0.05em;
+  }
+
+  /* ── CLOSING DECLARATION ── */
+  .closing-section {
+    background: var(--gold-pale);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 2rem 1.8rem;
+    margin-bottom: 3rem;
+    text-align: center;
+  }
+
+  .arabic-closing {
+    font-family: 'Amiri', serif;
+    font-size: clamp(1.3rem, 4vw, 1.8rem);
+    color: var(--emerald);
+    margin-bottom: 0.5rem;
+    direction: rtl;
+    line-height: 1.6;
+  }
+
+  .closing-text {
+    font-size: 0.87rem;
+    color: var(--text-body);
+    line-height: 2;
+    text-align: justify;
+    margin-bottom: 1rem;
+  }
+
+  .closing-ayah-ref {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    font-style: italic;
+  }
+
+  /* ── FOOTER ── */
+  .doc-footer {
+    text-align: center;
+    padding: 1.5rem;
+    border-top: 1px solid var(--border);
+    font-size: 0.72rem;
+    color: var(--text-muted);
+    letter-spacing: 0.05em;
+  }
+
+  /* ── PAGE STAMP ── */
+  .page-stamp {
+    text-align: center;
+    font-size: 0.72rem;
+    color: var(--text-muted);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    margin-bottom: 2rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid rgba(201,168,76,0.3);
+  }
+
+  /* ── SPECIAL HIGHLIGHT BOX ── */
+  .highlight-box {
+    background: var(--emerald-light);
+    border: 1px solid rgba(26,74,53,0.25);
+    border-radius: 4px;
+    padding: 1.1rem 1.3rem;
+    margin: 0.8rem 0;
+    font-size: 0.87rem;
+    line-height: 1.9;
+    color: var(--emerald);
+    font-weight: 500;
+  }
+
+  .member-types {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    margin-top: 0.8rem;
+  }
+
+  @media(min-width: 520px) {
+    .member-types {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+
+  .member-card {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 1rem 1.1rem;
+  }
+
+  .member-card-title {
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: var(--emerald);
+    margin-bottom: 0.5rem;
+    padding-bottom: 0.4rem;
+    border-bottom: 1px solid var(--gold-pale);
+  }
+
+  .member-card-body {
+    font-size: 0.82rem;
+    line-height: 1.85;
+    color: var(--text-body);
+  }
+
+  /* ── FINANCE SOURCES ── */
+  .finance-sources {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.7rem;
+    margin-top: 0.6rem;
+  }
+
+  .finance-item {
+    background: var(--cream);
+    border: 1px solid rgba(201,168,76,0.3);
+    border-radius: 3px;
+    padding: 0.6rem 0.8rem;
+    font-size: 0.8rem;
+    color: var(--text-body);
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  .finance-item::before {
+    content: '◆';
+    color: var(--gold);
+    font-size: 0.55rem;
+    flex-shrink: 0;
+  }
+
+  @media(max-width: 400px) {
+    .finance-sources {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  /* ── RESPONSIVE ── */
+  @media(max-width: 600px) {
+    .cover-frame {
+      padding: 2rem 1.2rem;
+    }
+    .article {
+      padding: 1.1rem 1.1rem;
+    }
+    .preamble-section {
+      padding: 1.8rem 1.2rem;
+    }
+    .pledge-section {
+      padding: 2rem 1.2rem;
+    }
+    .content-wrapper {
+      padding: 2rem 1rem 4rem;
+    }
+    .chapter-header {
+      gap: 0.7rem;
+    }
+    .chapter-number {
+      width: 36px;
+      height: 36px;
+      font-size: 0.9rem;
+    }
+  }
+</style>
+</head>
+<body>
+
+<!-- ══════════════ COVER ══════════════ -->
+<div class="cover">
+  <div class="cover-frame">
+    <div class="cover-corner-br"></div>
+    <div class="cover-corner-bl"></div>
+
+    <div class="bismillah">بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ</div>
+    <div class="bismillah-translation">পরম করুণাময় ও অসীম দয়ালু আল্লাহর নামে</div>
+
+    <div class="cover-divider"></div>
+
+    <div class="org-name-bn">মুসলিম ইয়ুথ কমিউনিটি</div>
+    <div class="org-name-en">Muslim Youth Community</div>
+    <div class="org-abbr">MYC</div>
+
+    <div class="cover-subtitle">সাংগঠনিক গঠনতন্ত্র ও নিয়মাবলি</div>
+
+    <div class="cover-divider"></div>
+
+    <div class="cover-ayah">
+      <p>"তোমরাই শ্রেষ্ঠ জাতি — তোমাদের উদ্ভব হয়েছে মানুষের কল্যাণের জন্য।"<br>
+      — সূরা আল-ইমরান, আয়াত ১১০</p>
+    </div>
+  </div>
+  <div class="cover-tagline">আল্লাহর সন্তুষ্টির জন্য, মানবতার সেবায়</div>
+</div>
+
+<!-- ══════════════ MAIN CONTENT ══════════════ -->
+<div class="content-wrapper">
+
+  <div class="page-stamp">আল্লাহর সন্তুষ্টির জন্য, মানবতার সেবায়</div>
+
+  <!-- PREAMBLE -->
+  <div class="preamble-section">
+    <div class="section-label">প্রস্তাবনা · Preamble</div>
+    <p class="preamble-text">
+      আমরা, মুসলিম ইয়ুথ কমিউনিটির প্রতিষ্ঠাতা ও সদস্যবৃন্দ, এই বিশ্বাসে অবিচল যে ইসলামের আলোকে দীনিত একটি সচেতন, নৈতিক ও কর্মমুখী যুবসমাজ গড়ে তোলাই আমাদের সমাজের সর্বোচ্চ প্রয়োজন।
+    </p>
+    <br>
+    <p class="preamble-text">
+      আমরা বিশ্বাস করি — কোনো জাতির প্রকৃত পরিবর্তন তখনই আসে, যখন তার যুবশক্তি জ্ঞান, ঈমান ও আদর্শে বলীয়ান হয়। তাই আমরা একত্রিত হয়েছি — পাঠের আলোয়, সেবার হাতে এবং ভ্রাতৃত্বের বন্ধনে।
+    </p>
+    <br>
+    <p class="preamble-text">
+      এই গঠনতন্ত্র আমাদের সংগঠনের মূল বিধি, পথনির্দেশিকা এবং পারস্পরিক প্রতিশ্রুতির দলিল। এটি রচিত হয়েছে — আল্লাহর সন্তুষ্টি অর্জনের নিয়তে, মানুষের কল্যাণের সংকল্পে।
+    </p>
+  </div>
+
+  <!-- ══ CHAPTER 1 ══ -->
+  <div class="chapter">
+    <div class="chapter-header">
+      <div class="chapter-number">১</div>
+      <div class="chapter-title">১ম অধ্যায় — নাম, কার্যালয় ও মূল পরিচিতি</div>
+    </div>
+
+    <div class="article">
+      <div class="article-title">১.১ সংগঠনের নাম</div>
+      <p class="article-body">এই সংগঠনের নাম: "মুসলিম ইয়ুথ কমিউনিটি" (Muslim Youth Community)। সংক্ষেপে MYC।</p>
+    </div>
+
+    <div class="article">
+      <div class="article-title">১.২ কার্যালয়</div>
+      <p class="article-body">সংগঠনের প্রধান কার্যালয়: [এখানে কার্যালয়ের পূর্ণ ঠিকানা বসবে]। প্রয়োজনে বিভিন্ন এলাকায় শাখা প্রতিষ্ঠা করা যাবে — মজলিস শুরার অনুমোদন সাপেক্ষে।</p>
+    </div>
+
+    <div class="article">
+      <div class="article-title">১.৩ আদর্শ ও প্রকৃতি</div>
+      <p class="article-body">এটি একটি অরাজনৈতিক, অলাভজনক, সমাজকল্যাণমূলক এবং ধর্মীয় সচেতনতামূলক স্বেচ্ছাসেবী সংগঠন। এই সংগঠন কোনো দল, গোষ্ঠী বা রাজনৈতিক মতাদর্শের প্রতিনিধিত্ব করে না।</p>
+    </div>
+
+    <div class="article">
+      <div class="article-title">১.৪ মূল লক্ষ্য ও উদ্দেশ্য</div>
+      <p class="article-body">এই সংগঠনের চারটি মূল লক্ষ্য:</p>
+      <ul class="value-list">
+        <li>যুব সমাজকে ধর্মীয় ও নৈতিক মূল্যবোধে উদ্বুদ্ধ করা।</li>
+        <li>পাঠাভ্যাস ও জ্ঞানচর্চার মাধ্যমে একটি আদর্শপ্রজন্ম গড়ে তোলা।</li>
+        <li>মানবিক গুণাবলি বিকাশে সহায়তা করা এবং সমাজসেবায় সক্রিয় থাকা।</li>
+        <li>দরিদ্র, অসহায় ও বিপদগ্রস্ত মানুষের পাশে দাঁড়ানো।</li>
+      </ul>
+    </div>
+
+    <div class="article">
+      <div class="article-title">১.৫ মূল মূল্যবোধ</div>
+      <p class="article-body">MYC-এর প্রতিটি কার্যক্রম নিম্নোক্ত মূল্যবোধ দ্বারা পরিচালিত হবে:</p>
+      <ul class="value-list">
+        <li><strong>ইখলাস (আন্তরিকতা):</strong> আল্লাহর সন্তুষ্টির জন্য কাজ করা, প্রশংসা বা পুরস্কারের প্রত্যাশা ছাড়া।</li>
+        <li><strong>ইনসাফ (ন্যায়বিচার):</strong> সকল সদস্যের সাথে ন্যায্য ও সমান আচরণ।</li>
+        <li><strong>উখুওয়াহ (ভ্রাতৃত্ব):</strong> একে অপরের প্রতি দয়া, সহযোগিতা ও দায়বদ্ধতা।</li>
+        <li><strong>ইলম (জ্ঞান):</strong> ক্রমাগত শেখার আগ্রহ এবং অজ্ঞতা দূর করার প্রচেষ্টা।</li>
+        <li><strong>খিদমাহ (সেবা):</strong> নিজের স্বার্থের আগে সমাজের স্বার্থ রাখা।</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- ══ CHAPTER 2 ══ -->
+  <div class="chapter">
+    <div class="chapter-header">
+      <div class="chapter-number">২</div>
+      <div class="chapter-title">২য় অধ্যায় — সাংগঠনিক কাঠামো ও নেতৃত্ব</div>
+    </div>
+
+    <div class="article">
+      <p class="article-body">সংগঠনটি পরামর্শনির্ভর (শুরাই) কাঠামোয় পরিচালিত হবে। এখানে কোনো স্থায়ী কেন্দ্রীয় নেতৃত্ব নেই — সকল সদস্যের পদমর্যাদা সমান, কেবল দায়িত্বের ধরনে পার্থক্য রয়েছে:</p>
+      <div class="org-hierarchy">
+        <div class="hierarchy-flow">
+          <div class="hierarchy-node">মজলিস শুরা (প্রতিষ্ঠাতা সদস্যবৃন্দ)</div>
+          <div class="hierarchy-arrow">↓</div>
+          <div class="hierarchy-node">কর্মবিভাগীয় দায়িত্বশীলগণ</div>
+          <div class="hierarchy-arrow">↓</div>
+          <div class="hierarchy-node">সক্রিয় সদস্যবৃন্দ</div>
+        </div>
+        <p class="hierarchy-note">উপদেষ্টা পরিষদ: পরামর্শদাতা হিসেবে পাশে থাকবেন</p>
+      </div>
+    </div>
+
+    <div class="article">
+      <div class="article-title">২.১ মজলিস শুরা — গঠন ও ভূমিকা</div>
+      <p class="article-body">সংগঠনের প্রতিষ্ঠাতা সদস্যবৃন্দ মিলে গঠিত হবে 'মজলিস শুরা'। এটি সংগঠনের সর্বোচ্চ সিদ্ধান্ত গ্রহণকারী পরিষদ। সকল গুরুত্বপূর্ণ বিষয়ে পরামর্শের ভিত্তিতে সিদ্ধান্ত নেওয়া হবে — একক কোনো ব্যক্তির ইচ্ছা বা ক্ষমতায় নয়।</p>
+      <br>
+      <p class="article-body">মজলিস শুরার সদস্যরা পদমর্যাদায় সম্পূর্ণ সমান। নির্দিষ্ট সময় অন্তর পরামর্শের ভিত্তিতে তাদের মধ্যে কাজ বণ্টন করা হবে — যেমন অর্থবিষয়ক দায়িত্ব একজনকে, অনলাইন ও যোগাযোগ বিষয়ক দায়িত্ব একজনকে — এভাবে।</p>
+      <br>
+      <p class="article-body">কোনো একটি নির্দিষ্ট ইভেন্ট বা কর্মসূচির জন্য সেই ইভেন্টের আমির (সাময়িক সমন্বয়কারী) পরামর্শক্রমে নির্ধারিত হবেন। তবে সার্বিকভাবে সংগঠনের কোনো স্থায়ী একক আমির থাকবেন না।</p>
+      <br>
+      <p class="article-body">মজলিস শুরার যে কোনো সদস্য যদি কোনো কারণে দায়িত্ব পালনে অপারগ হন, তবে বাকি সদস্যরা পরামর্শক্রমে সাময়িক ব্যবস্থা গ্রহণ করবেন।</p>
+    </div>
+
+    <div class="article">
+      <div class="article-title">২.২ মজলিস শুরার ক্ষমতা ও দায়িত্ব</div>
+      <ul class="value-list">
+        <li>সকল কার্যক্রমের পরিকল্পনা, তদারকি ও অনুমোদন পরামর্শক্রমে প্রদান।</li>
+        <li>সাংগঠনিক শৃঙ্খলা রক্ষা এবং সদস্যদের মধ্যকার বিরোধ মীমাংসা।</li>
+        <li>সকল আর্থিক লেনদেনে সম্মিলিত অনুমোদন প্রদান।</li>
+        <li>ইভেন্ট কমিটি গঠন ও বিলুপ্তির সিদ্ধান্ত।</li>
+        <li>নতুন সদস্য অনুমোদন এবং প্রয়োজনে সদস্যপদ বাতিল বা পুনর্বহালের সিদ্ধান্ত।</li>
+        <li>প্রয়োজনে জরুরি সভা আহ্বান এবং যে কোনো সদস্যের উদ্যোগে আলোচনার সুযোগ প্রদান।</li>
+      </ul>
+    </div>
+
+    <div class="article">
+      <div class="article-title">২.৩ উপদেষ্টা পরিষদ</div>
+      <p class="article-body">স্থানীয় বিজ্ঞ আলেম, শিক্ষক ও সচেতন ব্যক্তিদের সমন্বয়ে একটি 'উপদেষ্টা পরিষদ' মজলিস শুরার সহযোগী হিসেবে কাজ করবে। উপদেষ্টাগণ পদাধিকারবলে কোনো নির্বাহী সিদ্ধান্তের অংশ নন, তবে তাঁদের পরামর্শ অত্যন্ত গুরুত্বের সাথে বিবেচিত হবে।</p>
+    </div>
+
+    <div class="article">
+      <div class="article-title">২.৪ কোষাধ্যক্ষ পরিষদ</div>
+      <p class="article-body">আর্থিক স্বচ্ছতা নিশ্চিত করতে মজলিস শুরার পরামর্শক্রমে ৩ (তিন) সদস্যবিশিষ্ট একটি কোষাধ্যক্ষ পরিষদ মনোনীত হবে। তারা প্রতি মাসে আয়-ব্যয়ের হিসাব সংরক্ষণ করবেন এবং সদস্যদের সামনে উপস্থাপন করবেন।</p>
+    </div>
+
+    <div class="article">
+      <div class="article-title">২.৫ সক্রিয় সদস্যদের দায়িত্ব ও ভূমিকা</div>
+      <ul class="value-list">
+        <li><strong>মাঠ পর্যায়ে কার্যক্রম:</strong> সকল মানবিক ও সামাজিক কর্মসূচিতে সক্রিয়ভাবে অংশগ্রহণ।</li>
+        <li><strong>সদস্য সংগ্রহ:</strong> সৌজন্য ও আদর্শিক আচরণের মাধ্যমে দাওয়াহ ও নতুন সদস্য সংগ্রহ। কোনো অবস্থাতেই জোর-জবরদস্তি বা মেকামেলি হওয়া যাবে না।</li>
+        <li><strong>প্রচার ও প্রসার:</strong> ইভেন্ট ও কর্মসূচি স্থানীয় পর্যায়ে পরিচিত করা।</li>
+        <li><strong>আত্মসংশোধন:</strong> নিজের চরিত্র, জ্ঞান ও দ্বীনদারি উন্নত করার প্রতি সচেষ্ট থাকা।</li>
+        <li><strong>গোপনীয়তা রক্ষা:</strong> সংগঠনের অভ্যন্তরীণ বিষয় বাইরে প্রকাশ না করা।</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- ══ CHAPTER 3 ══ -->
+  <div class="chapter">
+    <div class="chapter-header">
+      <div class="chapter-number">৩</div>
+      <div class="chapter-title">৩য় অধ্যায় — ইভেন্ট ও অস্থায়ী কমিটি ব্যবস্থাপনা</div>
+    </div>
+
+    <div class="article">
+      <div class="article-title">৩.১ ইভেন্টনির্ভর কমিটি</div>
+      <p class="article-body">কোনো নির্দিষ্ট বড় কর্মসূচি (যেমন: বই পরীক্ষা, ত্রাণ বিতরণ, বার্ষিক সমাবেশ) আয়োজনের প্রয়োজনে মজলিস শুরা পরামর্শক্রমে একটি স্বতন্ত্র 'ইভেন্ট কমিটি' গঠন করবে।</p>
+    </div>
+
+    <div class="article">
+      <div class="article-title">৩.২ কমিটির কর্মপরিধি ও জবাবদিহিতা</div>
+      <p class="article-body">উক্ত কমিটি শুধুমাত্র সংশ্লিষ্ট ইভেন্টের পরিকল্পনা ও বাস্তবায়নে কাজ করবে। ইভেন্ট শেষে মজলিস শুরার কাছে পূর্ণাঙ্গ রিপোর্ট (কাজের বিবরণ ও আয়-ব্যয়) পেশ করে কমিটি বিলুপ্ত হবে।</p>
+    </div>
+
+    <div class="article">
+      <div class="article-title">৩.৩ স্বেচ্ছাসেবী সংস্কৃতি</div>
+      <p class="article-body">MYC বিশ্বাস করে স্বেচ্ছাসেবার মাধ্যমেই প্রকৃত পরিবর্তন আসে। সকল সদস্যকে উৎসাহিত করা হয় নিজের দক্ষতা, সময় ও শ্রম সংগঠনের কল্যাণে বিনামূল্যে দান করতে। মেধা ও আগ্রহ অনুযায়ী সদস্যরা বিভিন্ন কমিটিতে যোগ দিতে পারবেন।</p>
+    </div>
+  </div>
+
+  <!-- ══ CHAPTER 4 ══ -->
+  <div class="chapter">
+    <div class="chapter-header">
+      <div class="chapter-number">৪</div>
+      <div class="chapter-title">৪র্থ অধ্যায় — শিক্ষা, বৃত্তি ও মানবিক সহায়তা</div>
+    </div>
+
+    <div class="article">
+      <div class="article-title">৪.১ বই-নির্ভর প্রতিযোগিতামূলক পরীক্ষা</div>
+      <p class="article-body">যুবকদের মাঝে পাঠাভ্যাস ও সচেতনতা তৈরির লক্ষ্যে নিয়মিত নির্দিষ্ট ধর্মীয় ও সামাজিক বইয়ের ওপর প্রতিযোগিতামূলক পরীক্ষার আয়োজন করা হবে। পরীক্ষার বিষয়, সূচি ও নিয়মাবলি মজলিস শুরা পরামর্শক্রমে নির্ধারণ করবেন।</p>
+    </div>
+
+    <div class="article">
+      <div class="article-title">৪.২ মেধা যাচাই ও শিক্ষা বৃত্তি</div>
+      <p class="article-body">পরীক্ষার ফলাফলের ভিত্তিতে নির্বাচিতদের বিশেষ সম্মাননা, শিক্ষা উপকরণ অথবা মানসিক 'শিক্ষা বৃত্তি' প্রদান করা হবে। এই বৃত্তি সংগঠনের তহবিল ও স্বেচ্ছা অনুদান থেকে প্রদান করা হবে।</p>
+    </div>
+
+    <div class="article">
+      <div class="article-title">৪.৩ দ্বীনি শিক্ষা ও আলোচনা সভা</div>
+      <p class="article-body">নিয়মিত দ্বীনি আলোচনা, হালাকা (ছোট শিক্ষামূলক বৈঠক), কুরআন শিক্ষা কার্যক্রম এবং ইসলামিক ইতিহাস ও জীবনীনির্ভর আলোচনার আয়োজন করা হবে। এতে সকল বয়সের সদস্য অংশ নিতে পারবেন।</p>
+    </div>
+
+    <div class="article">
+      <div class="article-title">৪.৪ মানবিক সেবা কার্যক্রম</div>
+      <ul class="value-list">
+        <li>দরিদ্র ও অসুস্থ মানুষের চিকিৎসা সহায়তা প্রদান।</li>
+        <li>অভাবগ্রস্ত পরিবারের কর্মসংস্থান তৈরিতে সহায়তা।</li>
+        <li>প্রাকৃতিক দুর্যোগে ত্রাণ ও পুনর্বাসন কার্যক্রম পরিচালনা।</li>
+        <li>শিক্ষার সুযোগবঞ্চিত শিশু ও যুবকদের জন্য বিশেষ উদ্যোগ।</li>
+        <li>বৃদ্ধ ও একাকী মানুষের সেবায় নিয়মিত পরিদর্শন ও সহায়তা।</li>
+      </ul>
+    </div>
+
+    <div class="article">
+      <div class="article-title">৪.৫ পারিবারিক ও সামাজিক সচেতনতা</div>
+      <p class="article-body">মাদক, জুয়া, সাইবার অপরাধ ও নৈতিক অধঃপতন থেকে যুবসমাজকে রক্ষায় সচেতনতামূলক ক্যাম্পেইন পরিচালনা করা হবে। পরিবারকে সম্পৃক্ত করে সামাজিক পরিবর্তনের চেষ্টা করা হবে।</p>
+    </div>
+  </div>
+
+  <!-- ══ CHAPTER 5 ══ -->
+  <div class="chapter">
+    <div class="chapter-header">
+      <div class="chapter-number">৫</div>
+      <div class="chapter-title">৫ম অধ্যায় — সদস্যদের আত্মউন্নয়নমূলক কার্যক্রম</div>
+    </div>
+
+    <div class="article">
+      <p class="article-body">জ্ঞান, যোগ্যতা, ঈমান ও আমলে সদস্যরা যাতে উন্নত হতে পারে, এজন্য সংগঠনের সদস্যদের মধ্যে নিয়মিত অধ্যয়ন কার্যক্রম পরিচালিত হবে।</p>
+    </div>
+
+    <div class="article">
+      <div class="article-title">৫.১ অধ্যয়নের ক্যাটাগরি</div>
+      <p class="article-body">অধ্যয়নের ক্যাটাগরি দুইটি: (১) দ্বীনি বিষয় এবং (২) দুনিয়াবি বিষয়। প্রতিটি বিষয়ে যথাযথ পাঠ্যপুস্তক নির্ধারিত থাকবে।</p>
+    </div>
+
+    <div class="article">
+      <div class="article-title">৫.২ সাপ্তাহিক মিটিং ও কুইজ</div>
+      <p class="article-body">এক সপ্তাহব্যাপী নির্দিষ্ট অংশ অধ্যয়নের পর শুক্রবার বা অন্য সুবিধাজনক সময়ে অনলাইন প্ল্যাটফর্মে একটি মিটিং অনুষ্ঠিত হবে। সেখানে অধ্যয়নকৃত বিষয়ের উপর একটি কুইজ পরীক্ষা হবে। কুইজ পরীক্ষায় যারা ভালো করবে তাদের জন্য আকর্ষণীয় পুরস্কার প্রদানের ব্যবস্থা থাকতে পারে, যাতে তাদের আগ্রহ বৃদ্ধি পায়। তাছাড়া অধ্যয়নকৃত বিষয়ের উপরে সার্বিক আলোচনা করা হবে এবং পরবর্তী সপ্তাহের পাঠ পরিকল্পনা নির্ধারণ করা হবে।</p>
+    </div>
+  </div>
+
+  <!-- ══ CHAPTER 6 ══ -->
+  <div class="chapter">
+    <div class="chapter-header">
+      <div class="chapter-number">৬</div>
+      <div class="chapter-title">৬ষ্ঠ অধ্যায় — সদস্যপদ, যোগ্যতা ও রাজনৈতিক সীমাবদ্ধতা</div>
+    </div>
+
+    <div class="article">
+      <div class="article-title">৫.১ সদস্য হওয়ার যোগ্যতা</div>
+      <p class="article-body">নিম্নোক্ত শর্তে যে কোনো মুসলিম যুবক সদস্য হতে পারবেন:</p>
+      <ul class="value-list">
+        <li>সুস্থ মনস্তত্ত্বসম্পন্ন এবং ইসলামিক নৈতিকতায় বিশ্বাসী।</li>
+        <li>মাদক, জুয়া এবং অশ্লীলতা থেকে মুক্ত অথবা মুক্তির আকাঙ্ক্ষী।</li>
+        <li>সংগঠনের আদর্শ, লক্ষ্য ও গঠনতন্ত্রে বিশ্বাসী ও সম্মতিদাতা।</li>
+        <li>সক্রিয়ভাবে অংশগ্রহণ ও অবদান রাখতে আগ্রহী।</li>
+      </ul>
+    </div>
+
+    <div class="article">
+      <div class="article-title">৫.২ সদস্যপদ প্রক্রিয়া</div>
+      <p class="article-body">সদস্য হতে ইচ্ছুক ব্যক্তি একটি নির্ধারিত নিবন্ধন ফরম পূরণ করবেন। একজন বিদ্যমান সদস্যের সুপারিশ প্রয়োজন হবে। মজলিস শুরার অনুমোদনের মাধ্যমে সদস্যপদ চূড়ান্ত হবে।</p>
+    </div>
+
+    <div class="article">
+      <div class="article-title">৫.২(ক) সদস্যপদের দুটি ধারা</div>
+      <div class="highlight-box">গুরুত্বপূর্ণ নীতি: এই সংগঠনে সকল সদস্যের পদমর্যাদা সমান। কেবলমাত্র শৃঙ্খলা ও দায়িত্ব বণ্টনের স্বার্থে দুটি ধারায় সদস্যপদ বিভক্ত করা হয়েছে।</div>
+
+      <div class="member-types">
+        <div class="member-card">
+          <div class="member-card-title">● মজলিস শুরা সদস্য (প্রতিষ্ঠাতা সদস্যবৃন্দ)</div>
+          <p class="member-card-body">এঁরা পরামর্শের ভিত্তিতে সকল সাংগঠনিক সিদ্ধান্ত গ্রহণ করেন। তাঁদের মধ্যে নির্দিষ্ট সময় অন্তর কাজ বণ্টন করা হয় — যেমন অর্থবিষয়ক, অনলাইন বিষয়ক ইত্যাদি। কোনো ইভেন্টের জন্য সাময়িক সমন্বয়কারী (ইভেন্ট আমির) তাঁদের মধ্য থেকে পরামর্শক্রমে নির্ধারিত হন। এই দায়িত্ব একটি আমানত — সুবিধা নয়, বরং জবাবদিহিতার বোঝা।</p>
+        </div>
+        <div class="member-card">
+          <div class="member-card-title">● সক্রিয় সদস্য (নিয়োগদানকারী সদস্যবৃন্দ)</div>
+          <p class="member-card-body">সক্রিয় সদস্যরা সংগঠনের সকল কার্যক্রমে পূর্ণ অংশগ্রহণ করবেন। সকল বিষয়ে তাঁদের মতামত ও পরামর্শ দেওয়ার অধিকার থাকবে এবং তা যথাযথ গুরুত্বের সাথে বিবেচিত হবে। চূড়ান্ত সিদ্ধান্তের দায়িত্ব মজলিস শুরার উপর — এটি তাঁদের জন্য একটি সুবিধা, কারণ সংগঠনের সকল জবাবদিহিতার ভার তাঁদের বহন করতে হয় না। সময়ের সাথে যোগ্যতা ও আগ্রহের ভিত্তিতে যে কোনো সক্রিয় সদস্যকে মজলিস শুরায় অন্তর্ভুক্ত করা যাবে।</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="article">
+      <div class="article-title">৫.৩ রাজনৈতিক নিষেধাজ্ঞা</div>
+      <p class="article-body">যে কোনো রাজনৈতিক দলের সক্রিয় সদস্য বা পদধারী ব্যক্তি এই সংগঠনের সদস্য হতে পারবেন না। সংগঠনের নাম ব্যবহার করে ব্যক্তিগত বা রাজনৈতিক সুবিধা নেওয়া সম্পূর্ণ নিষিদ্ধ।</p>
+    </div>
+
+    <div class="article">
+      <div class="article-title">৫.৪ শৃঙ্খলা ও বহিষ্কার</div>
+      <p class="article-body">সংগঠনের আদর্শপরিপন্থী কাজে লিপ্ত হলে বা শৃঙ্খলা ভঙ্গ করলে মজলিস শুরার সম্মিলিত সিদ্ধান্তে সদস্যপদ বাতিল হবে। তবে অভিযুক্ত সদস্যকে অবশ্যই কারণ দর্শানোর সুযোগ দেওয়া হবে এবং মজলিস শুরার সামনে নিজের বক্তব্য উপস্থাপনের অধিকার থাকবে।</p>
+    </div>
+
+    <div class="article">
+      <div class="article-title">৫.৫ পদত্যাগ</div>
+      <p class="article-body">কোনো সদস্য ব্যক্তিগত কারণে পদত্যাগ করতে চাইলে মজলিস শুরা বরাবর লিখিত আবেদন করতে হবে। পদত্যাগ গৃহীত হওয়ার পরও ওই সদস্যের প্রতি সংগঠনের শ্রদ্ধা অক্ষুণ্ণ থাকবে।</p>
+    </div>
+  </div>
+
+  <!-- ══ CHAPTER 7 ══ -->
+  <div class="chapter">
+    <div class="chapter-header">
+      <div class="chapter-number">৭</div>
+      <div class="chapter-title">৭ম অধ্যায় — অর্থ ও তহবিল ব্যবস্থাপনা</div>
+    </div>
+
+    <div class="article">
+      <div class="article-title">৬.১ তহবিলের উৎস</div>
+      <div class="finance-sources">
+        <div class="finance-item">নিয়মিত সদস্যদের মাসিক চাঁদা</div>
+        <div class="finance-item">সচ্ছল শুভাকাঙ্ক্ষী ও প্রবাসীদের স্বেচ্ছা অনুদান</div>
+        <div class="finance-item">যাকাত ও ফিতরা (মানবিক সহায়তার জন্য নির্দিষ্ট)</div>
+        <div class="finance-item">ইভেন্ট থেকে প্রাপ্ত আয় (যদি প্রযোজ্য হয়)</div>
+        <div class="finance-item">সরকারি বা বেসরকারি অনুদান — শর্তে সংগঠনের আদর্শের সাথে সামঞ্জস্যপূর্ণ হলে</div>
+      </div>
+    </div>
+
+    <div class="article">
+      <div class="article-title">৬.২ ব্যয় ও স্বচ্ছতার নীতি</div>
+      <p class="article-body">সংগঠনের সকল আর্থিক লেনদেন মজলিস শুরার অনুমোদন সাপেক্ষে হতে হবে। প্রতি মাসের শেষে আয়ের উৎস ও ব্যয়ের খাতসমূহ সদস্যদের অবগত করার মাধ্যমে আর্থিক স্বচ্ছতা নিশ্চিত করা হবে।</p>
+      <br>
+      <p class="article-body">কোষাধ্যক্ষ পরিষদ একটি ডিজিটাল বা লিখিত হিসাবখাতা সংরক্ষণ করবে। বার্ষিক অডিটের ব্যবস্থা থাকবে — বাইরের বিশ্বস্ত ব্যক্তি দ্বারা।</p>
+    </div>
+
+    <div class="article">
+      <div class="article-title">৬.৩ অপব্যবহার নিষিদ্ধ</div>
+      <p class="article-body">সংগঠনের তহবিল ব্যক্তিগত কাজে ব্যবহার করা সম্পূর্ণ নিষিদ্ধ। এই বিধি লঙ্ঘন করলে সদস্যপদ বাতিলের পাশাপাশি আইনগত ব্যবস্থা নেওয়ার অধিকার সংগঠনের রয়েছে।</p>
+    </div>
+  </div>
+
+  <!-- ══ CHAPTER 8 ══ -->
+  <div class="chapter">
+    <div class="chapter-header">
+      <div class="chapter-number">৮</div>
+      <div class="chapter-title">৮ম অধ্যায় — বৈঠক, যোগাযোগ ও ডিজিটাল নীতি</div>
+    </div>
+
+    <div class="article">
+      <div class="article-title">৭.১ নিয়মিত সভা</div>
+      <p class="article-body">সংগঠনের সামগ্রিক কার্যক্রম পর্যালোচনার জন্য মাসে অন্তত একটি সাধারণ সভা অনুষ্ঠিত হবে। মজলিস শুরার সভা প্রতি দুই সপ্তাহে একবার অনুষ্ঠিত হবে।</p>
+    </div>
+
+    <div class="article">
+      <div class="article-title">৭.২ জরুরি সভা</div>
+      <p class="article-body">সাংগঠনিক প্রয়োজনে বা সংকটে মজলিস শুরার যে কোনো সদস্যের আহ্বানে জরুরি সভা হতে পারে। জরুরি সভায় সকল সদস্যের উপস্থিতি বাধ্যতামূলক — ব্যর্থ হলে লিখিত কারণ দর্শাতে হবে।</p>
+    </div>
+
+    <div class="article">
+      <div class="article-title">৭.৩ ডিজিটাল উপস্থিতি ও সামাজিক মাধ্যম নীতি</div>
+      <p class="article-body">সংগঠনের অফিশিয়াল পেজ বা গ্রুপে শুধুমাত্র অনুমোদিত বিষয়বস্তু প্রকাশ করা হবে। সদস্যরা ব্যক্তিগত অ্যাকাউন্টে সংগঠনের নামে বিতর্কিত বা অননুমোদিত কিছু প্রকাশ করতে পারবেন না।</p>
+      <br>
+      <p class="article-body">ডিজিটাল যোগাযোগেও ইসলামিক শিষ্টাচার বজায় রাখতে হবে। অন্য সদস্য বা ব্যক্তি সম্পর্কে অবমাননাকর পোস্ট বা মন্তব্য শাস্তিযোগ্য অপরাধ।</p>
+    </div>
+  </div>
+
+  <!-- ══ CHAPTER 9 ══ -->
+  <div class="chapter">
+    <div class="chapter-header">
+      <div class="chapter-number">৯</div>
+      <div class="chapter-title">৯ম অধ্যায় — বিবিধ ও সংশোধনী</div>
+    </div>
+
+    <div class="article">
+      <div class="article-title">৮.১ গঠনতন্ত্র সংশোধন</div>
+      <p class="article-body">সংগঠনের বৃহত্তর স্বার্থে মজলিস শুরার দুই-তৃতীয়াংশ সদস্যের সম্মতিক্রমে গঠনতন্ত্রের যে কোনো ধারা পরিবর্তন বা পরিমার্জন করা যাবে। সংশোধনীর বিষয়ে সকল সদস্যকে কমপক্ষে ১৪ দিন আগে অবহিত করতে হবে।</p>
+    </div>
+
+    <div class="article">
+      <div class="article-title">৮.২ বিরোধ নিষ্পত্তি</div>
+      <p class="article-body">সদস্যদের মধ্যে যে কোনো বিরোধ প্রথমে আলোচনার মাধ্যমে সমাধানের চেষ্টা করা হবে। সমাধান না হলে মজলিস শুরা মধ্যস্থতা করবে। শুরার সম্মিলিত সিদ্ধান্তই চূড়ান্ত বলে গণ্য হবে।</p>
+    </div>
+
+    <div class="article">
+      <div class="article-title">৮.৩ সংগঠন বিলুপ্তি</div>
+      <p class="article-body">শুধুমাত্র তিন-চতুর্থাংশ সদস্যের সম্মতিতে এবং উপদেষ্টা পরিষদের পরামর্শে সংগঠন বিলুপ্ত করা যাবে। বিলুপ্তির ক্ষেত্রে সমস্ত সম্পদ কোনো ইসলামিক দাতব্য প্রতিষ্ঠানে হস্তান্তর করা হবে।</p>
+    </div>
+  </div>
+
+  <!-- ══ PLEDGE ══ -->
+  <div class="pledge-section">
+    <div class="pledge-title">সদস্য অঙ্গীকার</div>
+    <p class="pledge-text">
+      আমি সাক্ষ্য দিচ্ছি যে, আল্লাহ ছাড়া কোনো ইলাহ নেই এবং মুহাম্মাদ (صلى الله عليه وسلم) তাঁর রাসূল। আমি অঙ্গীকার করছি যে — এই সংগঠনের গঠনতন্ত্র ও আদর্শ মেনে চলব। আল্লাহর সন্তুষ্টির জন্য মানুষের সেবা করব। সংগঠনের মান ও সম্মান রক্ষা করব। ভ্রাতৃত্বের বন্ধন অটুট রাখব।
+    </p>
+    <div class="pledge-sig">
+      <div class="sig-field">
+        <div class="sig-line"></div>
+        <div class="sig-label">সদস্যের স্বাক্ষর</div>
+      </div>
+      <div class="sig-field">
+        <div class="sig-line"></div>
+        <div class="sig-label">তারিখ</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══ CLOSING ══ -->
+  <div class="closing-section">
+    <div class="section-label">ঘোষণা</div>
+    <p class="closing-text">
+      এই গঠনতন্ত্র সংগঠনের শৃঙ্খলা ও আদর্শ বজায় রাখার মূল দলিল হিসেবে গণ্য হবে। প্রতিটি সদস্য এই নিয়মাবলি মেনে চলতে দায়বদ্ধ। আমরা বিশ্বাস করি — আল্লাহর সাহায্য তাদের সাথে থাকে যারা তাঁর রাস্তায় নিঃস্বার্থভাবে কাজ করে।
+    </p>
+    <div class="arabic-closing">وَاللهُ وَلِيُّ الْمُؤْمِنِيْن</div>
+    <p class="closing-ayah-ref">"আল্লাহ মুমিনদের অভিভাবক।" — সূরা আলে ইমরান</p>
+  </div>
+
+</div>
+
+<!-- ══ FOOTER ══ -->
+<div class="doc-footer">
+  Muslim Youth Community · MYC · সাংগঠনিক গঠনতন্ত্র
+</div>
+
+</body>
+</html>
